@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Die Entwicklung von HTML – von den Anfängen bis HTML5</title>
+
+  <link rel="stylesheet" href="dist/reset.css">
+  <link rel="stylesheet" href="dist/reveal.css">
+  <link rel="stylesheet" href="dist/theme/night.css">
+
+  <style>
+    :root {
+      --reveal-heading-color: #e0b333;
+    }
+
+    .reveal {
+      font-size: 32px;
+      color: #fff;
+    }
+
+    .reveal h1 {
+      margin-bottom: 0.4em;
+      font-size: 2em;
+      line-height: 1.15;
+      color: var(--reveal-heading-color);
+    }
+
+    .reveal h2 {
+      width: 100%;
+      margin: 0 0 30px;
+      font-size: 1.45em;
+      line-height: 1.2;
+      text-align: left;
+      color: var(--reveal-heading-color);
+    }
+
+    .reveal p,
+    .reveal li {
+      font-size: 1em;
+      line-height: 1.35;
+    }
+
+    .reveal ul {
+      flex: 0 1 45%;
+      margin: 0;
+      padding-left: 1.1em;
+      text-align: left;
+    }
+
+    .reveal li {
+      margin-bottom: 0.45em;
+    }
+
+    .reveal section img {
+      display: block;
+      flex: 0 1 48%;
+      max-width: 100%;
+      max-height: 55vh;
+      width: auto;
+      height: auto;
+      margin: 0;
+      object-fit: contain;
+      border: 3px solid var(--reveal-heading-color);
+      border-radius: 10px;
+      background: white;
+      padding: 5px;
+    }
+
+    .slide-content {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 40px;
+      width: 100%;
+    }
+
+    .tag-box {
+      max-width: 800px;
+      margin: 30px auto 0;
+      padding: 20px;
+      border-left: 5px solid var(--reveal-heading-color);
+      background: rgba(224, 179, 51, 0.12);
+      font-size: 1.1em;
+      line-height: 1.6;
+      text-align: left;
+    }
+
+    .title-slide,
+    .thanks-slide {
+      text-align: center;
+    }
+
+    .title-slide h1,
+    .thanks-slide h1 {
+      text-align: center;
+    }
+
+    .image-only {
+      justify-content: center;
+    }
+
+    .image-only img {
+      flex-basis: auto;
+      max-width: 80%;
+      max-height: 60vh;
+    }
+
+    @media (max-width: 800px) {
+      .reveal {
+        font-size: 25px;
+      }
+
+      .slide-content {
+        flex-direction: column;
+        gap: 20px;
+      }
+
+      .reveal section img {
+        flex-basis: auto;
+        max-height: 35vh;
+      }
+
+      .reveal ul {
+        flex-basis: auto;
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="reveal">
+    <div class="slides">
+
+      <!-- Titelfolie -->
+      <section class="title-slide">
+        <h1>Die Entwicklung von HTML</h1>
+        <p>Von den Anfängen bis HTML5</p>
+        <p>Tartour Sama</p> 
+      </section>
+
+      <!-- Folie 2 -->
+      <section>
+        <h1>CERN 1989</h1>
+        <div class="tag-box">
+          <strong>HTML</strong> = Struktur<br>
+          <strong>HTTP</strong> = Transport<br> 
+          <strong>URL</strong> = Adresse
+        </div>
+      </section>
+
+      <!-- Folie 3 -->
+      <section>
+        <h1>HTML 1.0</h1>
+        <div class="slide-content image-only">
+          <img src="HTML1.PNG" alt="Beispiel zu HTML 1.0">
+        </div>
+      </section>
+
+      <!-- Folie 4 -->
+      <section>
+        <h1>HTML 2.0</h1>
+        <div class="slide-content">
+          <img src="HTML2.gif" alt="Bild zu HTML 2.0">
+          <ul>
+            <li>Einführung von Formularen</li>
+            <li>Benutzereingaben werden möglich</li>
+            <li>Interaktivität beginnt</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Folie 5 -->
+      <section>
+        <h1>HTML 3.0</h1>
+        <div class="slide-content">
+          <img src="HTML3.gif" alt="Bild zu HTML 3.0">
+          <ul>
+            <li>Tabellen und Layout</li>
+            <li>Der Entwurf war sehr komplex</li>
+            <li>HTML 3.0 setzte sich nicht durch</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Folie 6 -->
+      <section>
+        <h1>HTML 4.0</h1>
+        <div class="slide-content">
+          <img src="HTML4.jfif" alt="Bild zu HTML 4.0">
+          <ul>
+            <li>Inhalt und Design werden getrennt</li>
+            <li>CSS kommt zum Einsatz</li>
+            <li>Barrierefreiheit wird wichtiger</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Folie 7 -->
+      <section>
+        <h1>XHTML</h1>
+        <div class="slide-content">
+          <img src="XHTML.png" alt="Bild zu XHTML">
+          <ul>
+            <li>Strenge Regeln für den Code</li>
+            <li>Fehler können Probleme verursachen</li>
+            <li>Die Regeln waren oft unflexibel</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Folie 8 -->
+      <section>
+        <h1>HTML5</h1>
+        <div class="slide-content">
+          <img src="HTML5.PNG" alt="Bild zu HTML5">
+          <ul>
+            <li>Unterstützung für Video und Audio</li>
+            <li>Semantische Elemente</li>
+            
+          </ul>
+        </div>
+      </section>
+
+      <section>
+  <h1>HTML, CSS und JavaScript</h1>
+
+  <div class="tag-box">
+    <strong>HTML</strong> gibt der Webseite ihre Struktur.<br>
+    <strong>CSS</strong> gestaltet das Aussehen.<br>
+    <strong>JavaScript</strong> macht die Webseite interaktiv.
+  </div>
+</section>
+
+      <!-- Folie 9 -->
+      <section class="thanks-slide">
+        <h1>Fazit und Zukunft</h1>
+      </section>
+
+      <!-- Schlussfolie -->
+      <section class="thanks-slide">
+        <h1>Danke!</h1>
+      </section>
+
+    </div>
+  </div>
+
+  <script src="dist/reveal.js"></script>
+  <script>
+    Reveal.initialize({
+      hash: true,
+      transition: "slide",
+      controls: true,
+      progress: true,
+      fragments: false
+    });
+  </script>
+</body>
+</html>
